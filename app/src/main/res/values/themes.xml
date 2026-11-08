@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Veloce Precision Instrument dark cockpit theme: kills the white
+         cold-start flash and keeps both light/dark system settings
+         rendering the Obsidian Base canvas. -->
+    <style name="Theme.GPSSpeedLogger" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#090A0F</item>
+        <item name="android:statusBarColor">#090A0F</item>
+        <item name="android:navigationBarColor">#090A0F</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <!-- Android 12+ splash screen: Obsidian Base background, no icon flash of white. -->
+        <item name="android:windowSplashScreenBackground">#090A0F</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="android:windowSplashScreenAnimationDuration">150</item>
+    </style>
+
+    <!-- Post-splash theme applied automatically on Android 12+ after the
+         splash window; keeps the dark window behind the Compose UI. -->
+    <style name="Theme.GPSSpeedLogger.Starting">
+        <item name="android:windowBackground">#090A0F</item>
+    </style>
+
+</resources>

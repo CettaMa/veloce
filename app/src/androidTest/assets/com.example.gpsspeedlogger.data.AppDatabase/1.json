@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "gsl-v1-legacy-hash",
+    "entities": [
+      {
+        "tableName": "location_points",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `sessionId` TEXT NOT NULL, `timestampUtc` INTEGER NOT NULL, `latitude` REAL NOT NULL, `longitude` REAL NOT NULL, `altitudeMeters` REAL NOT NULL, `horizontalAccuracyMeters` REAL NOT NULL, `gpsSpeedMps` REAL, `calculatedSpeedMps` REAL, `bearingDegrees` REAL)",
+        "fields": [
+          { "fieldPath": "id", "columnName": "id", "affinity": "INTEGER", "notNull": true },
+          { "fieldPath": "sessionId", "columnName": "sessionId", "affinity": "TEXT", "notNull": true },
+          { "fieldPath": "timestampUtc", "columnName": "timestampUtc", "affinity": "INTEGER", "notNull": true },
+          { "fieldPath": "latitude", "columnName": "latitude", "affinity": "REAL", "notNull": true },
+          { "fieldPath": "longitude", "columnName": "longitude", "affinity": "REAL", "notNull": true },
+          { "fieldPath": "altitudeMeters", "columnName": "altitudeMeters", "affinity": "REAL", "notNull": true },
+          { "fieldPath": "horizontalAccuracyMeters", "columnName": "horizontalAccuracyMeters", "affinity": "REAL", "notNull": true },
+          { "fieldPath": "gpsSpeedMps", "columnName": "gpsSpeedMps", "affinity": "REAL", "notNull": false },
+          { "fieldPath": "calculatedSpeedMps", "columnName": "calculatedSpeedMps", "affinity": "REAL", "notNull": false },
+          { "fieldPath": "bearingDegrees", "columnName": "bearingDegrees", "affinity": "REAL", "notNull": false }
+        ],
+        "primaryKey": { "autoGenerate": true, "columnNames": ["id"] },
+        "indices": [],
+        "foreignKeys": []
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'gsl-v1-legacy-hash')"
+    ]
+  }
+}

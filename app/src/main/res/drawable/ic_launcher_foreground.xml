@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Dashed compass ring (#1F242E) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-38.88,0a38.88,38.88 0,1 1,77.76 0a38.88,38.88 0,1 1,-77.76 0"
+        android:strokeWidth="3.24"
+        android:strokeColor="#1F242E"
+        android:strokeLineCap="round" />
+
+    <!-- Cardinal tick marks (#64748B) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,21.6 L54,32.4 M86.4,54 L75.6,54 M54,86.4 L54,75.6 M21.6,54 L32.4,54"
+        android:strokeWidth="2.7"
+        android:strokeColor="#64748B"
+        android:strokeLineCap="round" />
+
+    <!-- Navigation arrow: Hyper Lime (#D8FF3E) -->
+    <path
+        android:fillColor="#D8FF3E"
+        android:pathData="M54,36.72 L71.28,71.28 L54,60.48 L36.72,71.28 Z" />
+
+    <!-- Center pip cut (Obsidian Base #0E1015) -->
+    <path
+        android:fillColor="#0E1015"
+        android:pathData="M54,60.48m-3.24,0a3.24,3.24 0,1 1,6.48 0a3.24,3.24 0,1 1,-6.48 0" />
+</vector>

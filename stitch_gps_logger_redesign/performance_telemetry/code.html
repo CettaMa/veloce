@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100..900&family=Space+Grotesk:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#121318;color:#e3e1e9;}body{overscroll-behavior:none;-webkit-font-smoothing:antialiased;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"outline":"#8f937a","tertiary":"#ffffff","inverse-surface":"#e3e1e9","secondary-fixed-dim":"#00daf3","error":"#ffb4ab","on-tertiary-fixed":"#0b1c30","error-container":"#93000a","on-secondary":"#00363d","outline-variant":"#454934","surface-container-highest":"#34343a","inverse-primary":"#536600","on-tertiary-container":"#56657c","surface-tint":"#b0d500","secondary":"#bdf4ff","on-primary-fixed-variant":"#3e4c00","on-secondary-container":"#00616d","surface-dim":"#121318","on-primary-container":"#586c00","on-error":"#690005","tertiary-fixed":"#d3e4fe","primary":"#ffffff","on-secondary-fixed":"#001f24","secondary-fixed":"#9cf0ff","surface":"#121318","tertiary-fixed-dim":"#b7c8e1","surface-container-high":"#292a2f","on-surface-variant":"#c5c9ae","secondary-container":"#00e3fd","surface-bright":"#38393f","on-primary":"#2a3400","on-secondary-fixed-variant":"#004f58","surface-container-low":"#1a1b21","background":"#121318","on-tertiary":"#213145","on-error-container":"#ffdad6","surface-container-lowest":"#0d0e13","on-background":"#e3e1e9","on-surface":"#e3e1e9","primary-fixed":"#cbf230","surface-container":"#1e1f25","primary-fixed-dim":"#b0d500","on-tertiary-fixed-variant":"#38485d","surface-variant":"#34343a","on-primary-fixed":"#171e00","primary-container":"#cbf230","inverse-on-surface":"#2f3036","tertiary-container":"#d3e4fe"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-lg":"1rem","gutter":"0.75rem","margin":"1rem","space-sm":"0.5rem","space-xl":"1.5rem","space-xs":"0.25rem","space-md":"0.75rem"},"fontFamily":{"data-lg":["JetBrains Mono"],"headline-md":["Space Grotesk"],"display-xl-mobile":["JetBrains Mono"],"title-sm":["Space Grotesk"],"data-sm":["JetBrains Mono"],"data-md":["JetBrains Mono"],"headline-lg":["Space Grotesk"],"label-caps":["JetBrains Mono"],"display-xl":["JetBrains Mono"],"body-md":["Space Grotesk"]},"fontSize":{"data-lg":["28px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-md":["18px",{"lineHeight":"24px","letterSpacing":"0.02em","fontWeight":"600"}],"display-xl-mobile":["44px",{"lineHeight":"48px","letterSpacing":"-0.03em","fontWeight":"700"}],"title-sm":["14px",{"lineHeight":"18px","letterSpacing":"0.05em","fontWeight":"600"}],"data-sm":["13px",{"lineHeight":"16px","letterSpacing":"0em","fontWeight":"500"}],"data-md":["18px",{"lineHeight":"22px","letterSpacing":"-0.01em","fontWeight":"500"}],"headline-lg":["24px",{"lineHeight":"30px","letterSpacing":"0.04em","fontWeight":"700"}],"label-caps":["10px",{"lineHeight":"12px","letterSpacing":"0.12em","fontWeight":"600"}],"display-xl":["64px",{"lineHeight":"68px","letterSpacing":"-0.03em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.25)]"><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span><span class="font-label-caps text-label-caps text-primary-container tracking-wider">VELOCE</span></div><span class="font-data-sm text-data-sm text-on-surface-variant">3D FIX · 10Hz · HDOP 0.8</span></div></div><div class="flex items-center gap-space-md"><div class="flex flex-col items-end"><span class="font-title-sm text-title-sm text-primary uppercase tracking-wider">Analytics</span><span class="font-label-caps text-label-caps text-secondary-fixed-dim">STANDBY</span></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1Wvg8_ljFCJIW2ztpDbONj_r0ZMVhR7XW9v218TkfcuPZFPt9bw9GN9B45XCapWljOgN4tWJHgNgNwScD-p3gbnZGN2McbP7rMwHu92DXnEyvwMrZ1GIrjmKhzysjor5SW2IMXv1qm4KV-hYltyBdwFvYBUapyprpV7LIN9IZCuWUub_M1nuxkJhXw6Ji3407eVYlOBDt0nrdQ4Y0AkhOeHqiy73LzOMkQztDpvb_x8gJ7BgNAiZxsD2is"/></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full px-gutter gap-space-md py-space-sm">
+<!-- Session Overview & Contextual Mini Strip -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-primary-container shadow-sm"></span>
+<span class="font-headline-md text-headline-md text-primary tracking-wide">TELEMETRY ANALYSIS</span>
+</div>
+<span class="font-data-sm text-data-sm text-on-surface-variant">OCT 24 · 09:41 CEST</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-caps text-label-caps">
+<span>MUGELLO GP · SECTOR 1-3</span>
+<span class="text-secondary-fixed-dim">GNSS 10Hz + 6-AXIS IMU</span>
+</div>
+</div>
+<!-- Scrubbable Timeline Controller -->
+<div class="bg-surface-container-low p-space-md rounded-xl shadow-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-label-caps text-label-caps text-on-surface-variant">SESSION CURSOR</span>
+<span class="font-data-md text-data-md text-primary font-bold" id="scrubTimeDisplay">00:34:12</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-xs py-0.5 rounded bg-surface-container-highest text-primary font-label-caps text-label-caps hover:bg-surface-bright transition-colors flex items-center gap-1" id="playbackToggle">
+<span class="material-symbols-outlined text-[14px]">play_arrow</span> LIVE SCRUB
+        </button>
+</div>
+</div>
+<!-- Interactive Track Rail -->
+<div class="relative w-full py-1">
+<input class="w-full h-1.5 bg-surface-container-highest rounded-lg appearance-none cursor-pointer accent-primary-container focus:outline-none" id="telemetryScrubber" max="100" min="0" type="range" value="44"/>
+<div class="flex justify-between items-center mt-1 text-on-surface-variant font-data-sm text-[11px]">
+<span>00:00:00</span>
+<span class="text-primary-container font-semibold">T2 APEX (44%)</span>
+<span>01:18:00</span>
+</div>
+</div>
+</div>
+<!-- Primary Speed Telemetry Deck -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-md flex flex-col gap-space-sm relative overflow-hidden">
+<!-- Card Head & Interactive Scrubber Readout -->
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Velocity Telemetry</span>
+<div class="flex items-baseline gap-space-xs mt-0.5">
+<span class="font-display-xl-mobile text-display-xl-mobile text-primary tracking-tight" id="instantSpeed">138.4</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">KM/H</span>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1 text-right">
+<div class="flex items-center gap-space-xs">
+<span class="inline-block w-2.5 h-0.5 bg-primary-container"></span>
+<span class="font-label-caps text-label-caps text-primary-container">GPS RAW</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="inline-block w-2.5 h-0.5 border-b border-dashed border-secondary-fixed-dim"></span>
+<span class="font-label-caps text-label-caps text-secondary-fixed-dim">IMU FILTERED</span>
+</div>
+<span class="font-data-sm text-data-sm text-on-surface-variant mt-0.5" id="instantG">+1.24 G LAT</span>
+</div>
+</div>
+<!-- Dual Trace Precision Graph (SVG) -->
+<div class="relative w-full h-48 mt-space-xs select-none">
+<!-- Gridlines & Horizontal Axes Thresholds -->
+<div class="absolute inset-0 flex flex-col justify-between pointer-events-none text-on-surface-variant font-label-caps text-[10px]">
+<div class="flex items-center w-full justify-between opacity-30">
+<span>150 KM/H</span>
+<div class="w-full ml-2 h-px bg-outline-variant opacity-25"></div>
+</div>
+<div class="flex items-center w-full justify-between opacity-30">
+<span>100 KM/H</span>
+<div class="w-full ml-2 h-px bg-outline-variant opacity-25"></div>
+</div>
+<div class="flex items-center w-full justify-between opacity-30">
+<span>50 KM/H</span>
+<div class="w-full ml-2 h-px bg-outline-variant opacity-25"></div>
+</div>
+<div class="flex items-center w-full justify-between opacity-30">
+<span>0 KM/H</span>
+<div class="w-full ml-2 h-px bg-outline-variant opacity-25"></div>
+</div>
+</div>
+<!-- Curves Layer -->
+<svg class="w-full h-full overflow-visible" preserveaspectratio="none" viewbox="0 0 400 180">
+<defs>
+<lineargradient id="limeShade" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#cbf230" stop-opacity="0.22"></stop>
+<stop offset="100%" stop-color="#cbf230" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- Shaded Area Under GPS Trace -->
+<path d="M 0,165 Q 40,160 80,110 T 160,35 T 240,85 T 320,25 L 400,105 L 400,175 L 0,175 Z" fill="url(#limeShade)"></path>
+<!-- IMU Computed Curve (Cyan Dashed) -->
+<path d="M 0,165 Q 40,158 80,108 T 160,38 T 240,82 T 320,28 L 400,102" fill="none" opacity="0.9" stroke="#00daf3" stroke-dasharray="3 3" stroke-width="1.8"></path>
+<!-- GPS Primary Curve (Lime Solid) -->
+<path d="M 0,165 Q 40,160 80,110 T 160,35 T 240,85 T 320,25 L 400,105" fill="none" stroke="#cbf230" stroke-linecap="round" stroke-width="2.2"></path>
+<!-- Dynamic Scrubber Vertical Line & Hover Anchor -->
+<line id="scrubLine" opacity="0.75" stroke="#ffffff" stroke-dasharray="2 2" stroke-width="1" x1="176" x2="176" y1="0" y2="175"></line>
+<circle class="shadow-sm" cx="176" cy="46" fill="#cbf230" id="scrubPoint" r="4"></circle>
+</svg>
+</div>
+<!-- Chart Telemetry Mini Legend & Stats -->
+<div class="flex items-center justify-between pt-space-xs font-data-sm text-data-sm text-on-surface-variant">
+<span>MIN: <strong class="text-primary font-medium">12.1 km/h</strong></span>
+<span>AVG: <strong class="text-primary font-medium">94.7 km/h</strong></span>
+<span>PEAK: <strong class="text-primary-container font-semibold">154.2 km/h</strong></span>
+</div>
+</div>
+<!-- Elevation & Gradient Profile -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">landscape</span>
+<span class="font-headline-md text-headline-md text-primary">ELEVATION & GRADE</span>
+</div>
+<div class="flex items-center gap-space-sm font-data-sm text-data-sm">
+<span class="text-on-surface-variant">MIN <strong class="text-primary">687m</strong></span>
+<span class="text-on-surface-variant">MAX <strong class="text-primary-container">738m</strong></span>
+</div>
+</div>
+<!-- Minimalist Elevation SVG Area Chart -->
+<div class="relative w-full h-24 mt-1">
+<svg class="w-full h-full overflow-visible" preserveaspectratio="none" viewbox="0 0 400 90">
+<defs>
+<lineargradient id="elevGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#bdf4ff" stop-opacity="0.25"></stop>
+<stop offset="100%" stop-color="#bdf4ff" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<path d="M 0,75 C 60,78 120,45 180,50 C 240,55 300,15 360,20 L 400,32 L 400,90 L 0,90 Z" fill="url(#elevGradient)"></path>
+<path d="M 0,75 C 60,78 120,45 180,50 C 240,55 300,15 360,20 L 400,32" fill="none" stroke="#bdf4ff" stroke-width="1.8"></path>
+<!-- Peak Delta Marker -->
+<circle cx="330" cy="18" fill="#bdf4ff" r="3"></circle>
+</svg>
+<div class="absolute top-0 right-14 bg-surface-container-high px-space-xs py-0.5 rounded font-label-caps text-[9px] text-secondary">
+        +51m NET ELEV (GRAD 6.8%)
+      </div>
+</div>
+</div>
+<!-- Speed Zone Distribution Deck -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-md text-headline-md text-primary">SPEED ZONE DYNAMICS</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">TOTAL: 01:18:00</span>
+</div>
+<!-- Segmented Multi-Bar -->
+<div class="w-full h-3 rounded-full overflow-hidden flex bg-surface-container-highest">
+<div class="h-full bg-outline-variant" style="width: 27%;" title="0-20 km/h: 27%"></div>
+<div class="h-full bg-primary-container" style="width: 72%;" title="20-50 km/h: 72%"></div>
+<div class="h-full bg-secondary-fixed-dim" style="width: 1%;" title="50-80 km/h: 1%"></div>
+<div class="h-full bg-error" style="width: 0%;" title="80+ km/h: 0%"></div>
+</div>
+<!-- Dynamic Legend Grid -->
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs">
+<div class="bg-surface-container p-space-xs rounded flex items-center justify-between">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+<span class="font-data-sm text-data-sm text-on-surface truncate">0–20 km/h</span>
+</div>
+<span class="font-data-sm text-data-sm text-on-surface-variant">27% <span class="text-[11px] opacity-75">(20m)</span></span>
+</div>
+<div class="bg-surface-container p-space-xs rounded flex items-center justify-between">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-data-sm text-data-sm text-on-surface truncate">20–50 km/h</span>
+</div>
+<span class="font-data-sm text-data-sm text-primary-container font-semibold">72% <span class="text-[11px] opacity-75">(56m)</span></span>
+</div>
+<div class="bg-surface-container p-space-xs rounded flex items-center justify-between">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed-dim"></span>
+<span class="font-data-sm text-data-sm text-on-surface truncate">50–80 km/h</span>
+</div>
+<span class="font-data-sm text-data-sm text-on-surface-variant">1% <span class="text-[11px] opacity-75">(2m)</span></span>
+</div>
+<div class="bg-surface-container p-space-xs rounded flex items-center justify-between">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="w-2 h-2 rounded-full bg-surface-variant"></span>
+<span class="font-data-sm text-data-sm text-on-surface-variant truncate">80+ km/h</span>
+</div>
+<span class="font-data-sm text-data-sm text-on-surface-variant">0% <span class="text-[11px] opacity-75">(0m)</span></span>
+</div>
+</div>
+</div>
+<!-- Instrument Benchmarks & Timing Table -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary-container">timer</span>
+<span class="font-headline-md text-headline-md text-primary">BENCHMARKS & SENSORS</span>
+</div>
+<span class="font-label-caps text-label-caps text-secondary-fixed-dim">VBOX VERIFIED</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<!-- 0-100 Benchmark -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container rounded-lg">
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-primary">0–100 KM/H</span>
+<span class="font-data-sm text-[11px] text-on-surface-variant">CONF 98% · 0.62 G PEAK</span>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="font-data-lg text-data-lg text-primary-container">4.68</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">SEC</span>
+</div>
+</div>
+<!-- 60-130 Benchmark -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container rounded-lg">
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-primary">60–130 MPH</span>
+<span class="font-data-sm text-[11px] text-on-surface-variant">ROLLING ACCELERATION</span>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="font-data-lg text-data-lg text-primary">7.45</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">SEC</span>
+</div>
+</div>
+<!-- 100-0 Braking -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container rounded-lg">
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-primary">100–0 KM/H BRAKING</span>
+<span class="font-data-sm text-[11px] text-on-surface-variant">PEAK DECEL 1.08 G</span>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="font-data-lg text-data-lg text-secondary-fixed">34.2</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">METERS</span>
+</div>
+</div>
+<!-- Sensor Drift / Accuracy Metrics -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container rounded-lg">
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-primary">SENSOR DRIFT (RMSE)</span>
+<span class="font-data-sm text-[11px] text-on-surface-variant">KALMAN RESIDUAL CONVERGENCE</span>
+</div>
+<div class="flex items-baseline gap-1 text-right">
+<span class="font-data-md text-data-md text-primary">0.12 m/s</span>
+<span class="font-data-sm text-data-sm text-on-surface-variant">| r 0.99</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Reference Telemetry Context Archive Card -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-md flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md min-w-0">
+<img alt="Reference Telemetry Raw Feed" class="w-14 h-14 rounded-lg object-cover bg-surface-container-highest shadow-sm shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBW0YRk4YI0zhifQVBglLX5u9sa2UDqJgvqZpVg2ntRXt3B4A3csjpVGcAlfkDelAjfmwjp2yRM2fgm9SzKOHi7akhqMasrwuF1RZg513u9A3TbY5JU4-5CSoEYdzfhPaG9thXAHUqIM_CzReBQOu7H9yf2TuB5-woz2BEzdwPcZzOVoxSsIcRZHU1gKH1STt3Jg71QHaNg1jL8V-4AruX_Aeq2dh6TMpzl_MFmuZ0D5sO7jUYUO6uDMjm1huULXyjkAA"/>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm text-primary truncate">ORIGINAL TELEMETRY LOG</span>
+<span class="font-data-sm text-[11px] text-on-surface-variant truncate">RAW CSV 10Hz SESSION DUMP</span>
+</div>
+</div>
+<button class="px-space-md py-space-xs rounded bg-surface-container text-secondary-fixed-dim hover:bg-surface-bright transition-colors font-label-caps text-label-caps shrink-0">
+      EXPORT CSV
+    </button>
+</div>
+</div>
+<script>
+  (function() {
+    const scrubber = document.getElementById('telemetryScrubber');
+    const scrubLine = document.getElementById('scrubLine');
+    const scrubPoint = document.getElementById('scrubPoint');
+    const scrubTime = document.getElementById('scrubTimeDisplay');
+    const instantSpeed = document.getElementById('instantSpeed');
+    const instantG = document.getElementById('instantG');
+    const playbackToggle = document.getElementById('playbackToggle');
+
+    let isPlaying = false;
+    let playInterval = null;
+
+    function updateScrub(val) {
+      const percentage = parseFloat(val);
+      const svgX = (percentage / 100) * 400;
+      if (scrubLine) {
+        scrubLine.setAttribute('x1', svgX);
+        scrubLine.setAttribute('x2', svgX);
+      }
+
+      // Approximate smooth curve height based on scrub
+      const estimatedY = 165 - (Math.sin(percentage * 0.08) * 60 + Math.cos(percentage * 0.04) * 45);
+      if (scrubPoint) {
+        scrubPoint.setAttribute('cx', svgX);
+        scrubPoint.setAttribute('cy', Math.max(25, Math.min(160, estimatedY)));
+      }
+
+      // Update Time string
+      const totalSeconds = Math.floor((percentage / 100) * 4680); // 1h 18m
+      const mins = String(Math.floor(totalSeconds / 60)).padStart(2, '0');
+      const secs = String(totalSeconds % 60).padStart(2, '0');
+      if (scrubTime) scrubTime.textContent = '00:' + mins + ':' + secs;
+
+      // Realistic speed interpolation
+      const calculatedSpeed = (75 + Math.sin(percentage * 0.09) * 55 + (percentage % 7) * 2).toFixed(1);
+      if (instantSpeed) instantSpeed.textContent = calculatedSpeed;
+
+      // G-force calculation
+      const gForce = (0.4 + Math.cos(percentage * 0.08) * 0.9).toFixed(2);
+      if (instantG) instantG.textContent = (gForce >= 0 ? '+' : '') + gForce + ' G LAT';
+    }
+
+    if (scrubber) {
+      scrubber.addEventListener('input', function(e) {
+        updateScrub(e.target.value);
+      });
+    }
+
+    if (playbackToggle) {
+      playbackToggle.addEventListener('click', function() {
+        isPlaying = !isPlaying;
+        if (isPlaying) {
+          playbackToggle.innerHTML = '<span class="material-symbols-outlined text-[14px]">pause</span> PAUSE';
+          playInterval = setInterval(function() {
+            let nextVal = (parseFloat(scrubber.value) + 0.5);
+            if (nextVal > 100) nextVal = 0;
+            scrubber.value = nextVal;
+            updateScrub(nextVal);
+          }, 80);
+        } else {
+          playbackToggle.innerHTML = '<span class="material-symbols-outlined text-[14px]">play_arrow</span> LIVE SCRUB';
+          clearInterval(playInterval);
+        }
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-1px_12px_rgba(0,0,0,0.35)]" data-active-classes="text-primary-container"><div class="grid grid-cols-4 h-16 px-gutter items-center"><a class="flex flex-col items-center justify-center gap-space-xs text-on-surface-variant hover:text-on-surface transition-colors min-h-[44px]" data-path="hud" href="#"><span class="material-symbols-outlined text-[20px]">speed</span><span class="font-label-caps text-label-caps uppercase">HUD</span></a><a class="flex flex-col items-center justify-center gap-space-xs text-on-surface-variant hover:text-on-surface transition-colors min-h-[44px]" data-path="sessions" href="#"><span class="material-symbols-outlined text-[20px]">history</span><span class="font-label-caps text-label-caps uppercase">Sessions</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-space-xs transition-colors min-h-[44px] text-primary-container" data-path="analytics" href="#"><span class="material-symbols-outlined text-[20px]">monitoring</span><span class="font-label-caps text-label-caps uppercase">Analytics</span></a><a class="flex flex-col items-center justify-center gap-space-xs text-on-surface-variant hover:text-on-surface transition-colors min-h-[44px]" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">tune</span><span class="font-label-caps text-label-caps uppercase">Settings</span></a></div></nav></body></html>

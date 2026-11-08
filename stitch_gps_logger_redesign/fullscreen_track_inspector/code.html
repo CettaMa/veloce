@@ -1,0 +1,345 @@
+<!DOCTYPE html><html class="dark" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100..900&amp;family=Space+Grotesk:wght@100..900&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#121318;color:#e3e1e9;}body{overscroll-behavior:none;-webkit-font-smoothing:antialiased;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"outline":"#8f937a","tertiary":"#ffffff","inverse-surface":"#e3e1e9","secondary-fixed-dim":"#00daf3","error":"#ffb4ab","on-tertiary-fixed":"#0b1c30","error-container":"#93000a","on-secondary":"#00363d","outline-variant":"#454934","surface-container-highest":"#34343a","inverse-primary":"#536600","on-tertiary-container":"#56657c","surface-tint":"#b0d500","secondary":"#bdf4ff","on-primary-fixed-variant":"#3e4c00","on-secondary-container":"#00616d","surface-dim":"#121318","on-primary-container":"#586c00","on-error":"#690005","tertiary-fixed":"#d3e4fe","primary":"#ffffff","on-secondary-fixed":"#001f24","secondary-fixed":"#9cf0ff","surface":"#121318","tertiary-fixed-dim":"#b7c8e1","surface-container-high":"#292a2f","on-surface-variant":"#c5c9ae","secondary-container":"#00e3fd","surface-bright":"#38393f","on-primary":"#2a3400","on-secondary-fixed-variant":"#004f58","surface-container-low":"#1a1b21","background":"#121318","on-tertiary":"#213145","on-error-container":"#ffdad6","surface-container-lowest":"#0d0e13","on-background":"#e3e1e9","on-surface":"#e3e1e9","primary-fixed":"#cbf230","surface-container":"#1e1f25","primary-fixed-dim":"#b0d500","on-tertiary-fixed-variant":"#38485d","surface-variant":"#34343a","on-primary-fixed":"#171e00","primary-container":"#cbf230","inverse-on-surface":"#2f3036","tertiary-container":"#d3e4fe"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-lg":"1rem","gutter":"0.75rem","margin":"1rem","space-sm":"0.5rem","space-xl":"1.5rem","space-xs":"0.25rem","space-md":"0.75rem"},"fontFamily":{"data-lg":["JetBrains Mono"],"headline-md":["Space Grotesk"],"display-xl-mobile":["JetBrains Mono"],"title-sm":["Space Grotesk"],"data-sm":["JetBrains Mono"],"data-md":["JetBrains Mono"],"headline-lg":["Space Grotesk"],"label-caps":["JetBrains Mono"],"display-xl":["JetBrains Mono"],"body-md":["Space Grotesk"]},"fontSize":{"data-lg":["28px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-md":["18px",{"lineHeight":"24px","letterSpacing":"0.02em","fontWeight":"600"}],"display-xl-mobile":["44px",{"lineHeight":"48px","letterSpacing":"-0.03em","fontWeight":"700"}],"title-sm":["14px",{"lineHeight":"18px","letterSpacing":"0.05em","fontWeight":"600"}],"data-sm":["13px",{"lineHeight":"16px","letterSpacing":"0em","fontWeight":"500"}],"data-md":["18px",{"lineHeight":"22px","letterSpacing":"-0.01em","fontWeight":"500"}],"headline-lg":["24px",{"lineHeight":"30px","letterSpacing":"0.04em","fontWeight":"700"}],"label-caps":["10px",{"lineHeight":"12px","letterSpacing":"0.12em","fontWeight":"600"}],"display-xl":["64px",{"lineHeight":"68px","letterSpacing":"-0.03em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.25)]"><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><button class="w-11 h-11 flex items-center justify-center text-on-surface hover:text-primary transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[22px]">arrow_back</span></button><div class="flex flex-col"><span class="font-title-sm text-title-sm text-primary uppercase tracking-wider">Session Detail</span><span class="font-label-caps text-label-caps text-on-surface-variant">VELOCE TELEMETRY</span></div></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1Wvg8_ljFCJIW2ztpDbONj_r0ZMVhR7XW9v218TkfcuPZFPt9bw9GN9B45XCapWljOgN4tWJHgNgNwScD-p3gbnZGN2McbP7rMwHu92DXnEyvwMrZ1GIrjmKhzysjor5SW2IMXv1qm4KV-hYltyBdwFvYBUapyprpV7LIN9IZCuWUub_M1nuxkJhXw6Ji3407eVYlOBDt0nrdQ4Y0AkhOeHqiy73LzOMkQztDpvb_x8gJ7BgNAiZxsD2is"></div></header><main class="flex flex-col relative w-full pt-16 pb-safe bg-surface min-h-screen"><div class="flex flex-col w-full relative select-none">
+<!-- Interactive Viewport Canvas Area -->
+<div class="relative w-full h-[calc(100vh-4rem)] overflow-hidden bg-surface-container-lowest">
+<!-- Deep Tactical Vector Map Canvas & Telemetry SVG Track -->
+<div class="absolute inset-0 w-full h-full pointer-events-none">
+<svg class="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" viewBox="0 0 420 780" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient gradientUnits="userSpaceOnUse" id="mapGrid" x1="0" x2="40" y1="0" y2="40">
+<path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255, 255, 255, 0.025)" stroke-width="1"></path>
+</linearGradient>
+<!-- Speed Heatmap Gradient along telemetry segment -->
+<linearGradient id="telemetryGradient" x1="28%" x2="72%" y1="22%" y2="58%">
+<stop offset="0%" stop-color="#00daf3" stop-opacity="0.95"></stop>
+<stop offset="38%" stop-color="#9cf0ff" stop-opacity="0.95"></stop>
+<stop offset="52%" stop-color="#cbf230" stop-opacity="1"></stop>
+<stop offset="85%" stop-color="#ffffff" stop-opacity="1"></stop>
+<stop offset="100%" stop-color="#cbf230" stop-opacity="1"></stop>
+</linearGradient>
+<!-- Track ambient blur glow -->
+<filter height="140%" id="trackGlow" width="140%" x="-20%" y="-20%">
+<feGaussianBlur result="blur" stdDeviation="6"></feGaussianBlur>
+<feComposite in="SourceGraphic" in2="blur" operator="over"></feComposite>
+</filter>
+</defs>
+<!-- Base Dark Tactical Background Grid -->
+<rect fill="#0d0e13" height="100%" width="100%"></rect>
+<rect fill="url(#mapGrid)" height="100%" width="100%"></rect>
+<!-- Secondary Road Arteries / Topo Geometry -->
+<g fill="none" stroke="#1a1b21" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+<path d="M -20 180 Q 90 220 160 310 T 320 490 T 450 620"></path>
+<path d="M 430 110 Q 280 260 210 390 T 110 650"></path>
+<path d="M -30 460 C 80 430 190 490 310 440 T 440 370"></path>
+</g>
+<g fill="none" opacity="0.6" stroke="#292a2f" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+<!-- Minor Street Matrix resembling MapLibre style -->
+<path d="M 60 120 L 140 190 L 110 260 L 50 210 Z"></path>
+<path d="M 160 210 L 230 260 L 200 320 L 130 280 Z"></path>
+<path d="M 80 320 L 110 390 L 60 430 L 30 360 Z"></path>
+<path d="M 230 350 L 330 390 L 300 470 L 210 420 Z"></path>
+<path d="M 290 230 L 370 290 L 350 360 L 270 310 Z"></path>
+<path d="M 280 490 L 360 530 L 340 600 L 260 560 Z"></path>
+<path d="M 120 470 L 180 520 L 140 590 L 90 540 Z"></path>
+<path d="M 40 520 L 80 560 L 50 630 L 10 590 Z"></path>
+<path d="M 200 580 L 250 630 L 220 690 L 170 650 Z"></path>
+</g>
+<!-- Dynamic Sector & Waypoint Topological Labels -->
+<g class="font-label-caps text-label-caps select-none" fill="#454934" opacity="0.8">
+<text x="32" y="118">NGAMPRAH NORTH</text>
+<text x="240" y="248">SUKATANI SECTOR 2</text>
+<text x="74" y="380">KERAMULYA APEX</text>
+<text x="180" y="520">KERTAJAYA STRAIGHT</text>
+<text x="310" y="475">MARGAJAYA CHICANE</text>
+<text x="96" y="688">CIPEUANDEUY LOOP</text>
+</g>
+<!-- Heatmap Telemetry Track Path -->
+<!-- Track Underlay / Outer Glow -->
+<path d="M 124 286 L 102 432 L 296 492" fill="none" filter="url(#trackGlow)" id="trackPathHalo" opacity="0.18" stroke="#cbf230" stroke-linecap="round" stroke-linejoin="round" stroke-width="10"></path>
+<!-- Primary High-contrast Speed Gradient Vector Track -->
+<path d="M 124 286 L 102 432 L 296 492" fill="none" id="trackPath" stroke="url(#telemetryGradient)" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5"></path>
+<!-- Turn & Apex Indicators -->
+<circle cx="124" cy="286" fill="#00daf3" r="3.5"></circle>
+<circle cx="102" cy="432" fill="#cbf230" r="5" stroke="#121318" stroke-width="2"></circle>
+<circle cx="296" cy="492" fill="#ffb4ab" r="3.5"></circle>
+<!-- Realtime / Inspected Point Indicator (Animated/Adjustable Puck) -->
+<g id="inspectedPuck" transform="translate(199, 462)">
+<!-- Concentric Precision Rings -->
+<circle fill="#cbf230" fill-opacity="0.15" r="16"></circle>
+<circle fill="#121318" r="7" stroke="#cbf230" stroke-width="2.5"></circle>
+<circle fill="#ffffff" r="2"></circle>
+</g>
+</svg>
+</div>
+<!-- Floating Top Bar / Telemetry Meta Badge -->
+<div class="absolute top-4 left-3 right-3 flex items-start justify-between pointer-events-auto z-20">
+<!-- Session Chip Identifier -->
+<div class="flex items-center gap-space-sm bg-surface-container-high/90 backdrop-blur-md px-3.5 py-2 rounded-xl shadow-lg">
+<div class="w-2 h-2 rounded-full bg-primary-fixed animate-pulse"></div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-md text-title-sm text-primary uppercase tracking-wider">TRACK INSPECTOR</span>
+<span class="bg-surface-container-highest px-1.5 py-0.5 rounded text-[10px] font-data-sm text-on-surface-variant">GPS DUAL</span>
+</div>
+<span class="font-label-caps text-label-caps text-outline tracking-wider">SESSION D278D6A3 • 2,288 PTS</span>
+</div>
+</div>
+<!-- Quick Control Action Icons -->
+<div class="flex items-center gap-space-xs">
+<!-- Re-center Location Floating Action -->
+<button class="w-10 h-10 rounded-xl bg-surface-container-high/90 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary-fixed hover:bg-surface-container-highest transition-all shadow-lg active:scale-95" id="btnRecenter">
+<span class="material-symbols-outlined text-[20px]">filter_center_focus</span>
+</button>
+<!-- Cloud Sync / Telemetry Lock Badge -->
+<button class="w-10 h-10 rounded-xl bg-surface-container-high/90 backdrop-blur-md flex items-center justify-center text-primary-fixed shadow-lg hover:bg-surface-container-highest transition-all active:scale-95">
+<span class="material-symbols-outlined text-[20px]">cloud_done</span>
+</button>
+</div>
+</div>
+<!-- Speed Heatmap Scale Legend (Top Right Sub-panel) -->
+<div class="absolute top-20 right-3 z-20 pointer-events-auto bg-surface-container-high/90 backdrop-blur-md px-3 py-2.5 rounded-xl shadow-md flex flex-col gap-1.5 min-w-[138px]">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">SPEED HEATMAP</span>
+<span class="font-label-caps text-[9px] text-primary-fixed">KM/H</span>
+</div>
+<!-- Continuous Calibration Gradient Bar -->
+<div class="w-full h-1.5 rounded-full bg-gradient-to-r from-secondary-fixed-dim via-primary-fixed to-error"></div>
+<div class="flex items-center justify-between font-data-sm text-[11px] text-on-surface">
+<span class="text-secondary-fixed-dim">0</span>
+<span class="text-primary-fixed-dim">45</span>
+<span class="text-error font-data-md text-data-sm">71.2</span>
+</div>
+</div>
+<!-- Floating Track Inspection Tooltip Pill (Positioned Near Active Scrubber Point) -->
+<div class="absolute top-[48%] left-1/2 -translate-x-1/2 -translate-y-full z-20 pointer-events-none transition-all duration-75" id="scrubTooltip">
+<div class="bg-surface-container-highest/95 backdrop-blur-md px-3 py-1.5 rounded-lg shadow-xl flex items-center gap-space-sm">
+<div class="flex flex-col">
+<div class="flex items-baseline gap-1">
+<span class="font-data-lg text-data-lg text-primary-fixed" id="tooltipSpeed">58.4</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant">KM/H</span>
+</div>
+<span class="font-label-caps text-[9px] text-outline tracking-wider" id="tooltipCoords">6°51'24.8"S 107°30'18.2"E</span>
+</div>
+<div class="w-px h-6 bg-surface-variant"></div>
+<div class="flex flex-col items-end">
+<span class="font-label-caps text-[9px] text-secondary-fixed-dim tracking-wider">DELTA T</span>
+<span class="font-data-sm text-data-sm text-on-surface" id="tooltipDelta">+18m 24s</span>
+</div>
+</div>
+<!-- Triangle pointer -->
+<div class="w-0 h-0 border-x-4 border-x-transparent border-t-[6px] border-t-surface-container-highest mx-auto"></div>
+</div>
+<!-- Right Side Map Layer Floating Toggle Stack -->
+<div class="absolute bottom-60 right-3 z-20 flex flex-col gap-2 pointer-events-auto">
+<button class="w-9 h-9 rounded-lg bg-surface-container-high/90 backdrop-blur-md text-on-surface hover:text-primary flex items-center justify-center shadow-md active:scale-95" id="btnZoomIn">
+<span class="material-symbols-outlined text-[19px]">add</span>
+</button>
+<button class="w-9 h-9 rounded-lg bg-surface-container-high/90 backdrop-blur-md text-on-surface hover:text-primary flex items-center justify-center shadow-md active:scale-95" id="btnZoomOut">
+<span class="material-symbols-outlined text-[19px]">remove</span>
+</button>
+<button class="w-9 h-9 rounded-lg bg-surface-container-high/90 backdrop-blur-md text-secondary-fixed flex items-center justify-center shadow-md active:scale-95" id="btnLayerToggle">
+<span class="material-symbols-outlined text-[18px]">layers</span>
+</button>
+</div>
+<!-- Bottom Docked Telemetry HUD & Scrubber Sheet -->
+<div class="absolute bottom-0 inset-x-0 z-30 bg-surface-container-low/95 backdrop-blur-xl px-4 pt-3.5 pb-5 rounded-t-xl shadow-2xl flex flex-col gap-3">
+<!-- Scrubber Header Meta -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-primary-fixed">timeline</span>
+<span class="font-title-sm text-title-sm text-primary tracking-wider uppercase">SCRUB TRACK TO INSPECT</span>
+</div>
+<div class="flex items-center gap-space-xs font-data-sm text-data-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px] text-outline">schedule</span>
+<span id="activeTimestamp" class="">2026-09-13 14:16:09</span>
+</div>
+</div>
+<!-- Precision Interactive Timeline Scrubber -->
+<div class="flex flex-col gap-1.5 relative w-full pt-1 pb-1">
+<div class="relative w-full h-8 flex items-center cursor-pointer touch-none" id="scrubberTrack">
+<!-- Background Rail -->
+<div class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden relative">
+<!-- Active Fill -->
+<div class="h-full bg-primary-fixed" id="scrubberFill" style="width: 58%;"></div>
+</div>
+<!-- Scrubber Playhead / Handle -->
+<div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-4 h-6 rounded bg-primary-fixed shadow-[0_0_12px_rgba(203,242,48,0.4)] flex items-center justify-center cursor-grab" id="scrubberHandle" style="left: 58%;">
+<div class="w-0.5 h-3 bg-surface-container-lowest rounded-full"></div>
+</div>
+</div>
+<!-- Scrubber Terminal Waypoints & Progress Status -->
+<div class="flex items-center justify-between font-label-caps text-label-caps">
+<div class="flex items-center gap-1 text-secondary-fixed">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed-dim"></span>
+<span class="">START</span>
+</div>
+<span class="text-outline tracking-wider" id="pointCounter">INDEX 1,327 / 2,288 PTS</span>
+<div class="flex items-center gap-1 text-error">
+<span class="">FINISH</span>
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+</div>
+</div>
+</div>
+<!-- Realtime Telemetry Metric Cards Grid -->
+<div class="grid grid-cols-4 gap-space-xs pt-1">
+<!-- Speed Metric -->
+<div class="bg-surface-container px-2 py-2 rounded-lg flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-[9px] text-outline uppercase">VELOCITY</span>
+<span class="font-label-caps text-[8px] text-secondary-fixed">KM/H</span>
+</div>
+<div class="mt-1">
+<span class="font-data-md text-data-md text-primary-fixed font-semibold" id="statSpeed">58.4</span>
+</div>
+<div class="text-[9px] font-data-sm text-on-surface-variant truncate">PK 71.2</div>
+</div>
+<!-- Elevation Metric -->
+<div class="bg-surface-container px-2 py-2 rounded-lg flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-[9px] text-outline uppercase">ELEVATION</span>
+<span class="font-label-caps text-[8px] text-on-surface-variant">M</span>
+</div>
+<div class="mt-1">
+<span class="font-data-md text-data-md text-on-surface font-semibold" id="statElevation">712</span>
+</div>
+<div class="text-[9px] font-data-sm text-secondary-fixed truncate">+4.2% GRD</div>
+</div>
+<!-- G-Force / Lateral Dynamics -->
+<div class="bg-surface-container px-2 py-2 rounded-lg flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-[9px] text-outline uppercase">LAT G</span>
+<span class="font-label-caps text-[8px] text-on-surface-variant">G</span>
+</div>
+<div class="mt-1">
+<span class="font-data-md text-data-md text-on-surface font-semibold" id="statGForce">+0.42</span>
+</div>
+<div class="text-[9px] font-data-sm text-outline truncate">APEX 1.1G</div>
+</div>
+<!-- GNSS Precision / HDOP -->
+<div class="bg-surface-container px-2 py-2 rounded-lg flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-[9px] text-outline uppercase">HDOP</span>
+<span class="font-label-caps text-[8px] text-primary-fixed">10HZ</span>
+</div>
+<div class="mt-1">
+<span class="font-data-md text-data-md text-on-surface font-semibold" id="statHdop">0.82</span>
+</div>
+<div class="text-[9px] font-data-sm text-primary-fixed-dim truncate">16 SATS</div>
+</div>
+</div>
+<!-- Action Utilities Footer Bar -->
+<div class="flex items-center justify-between pt-1 font-body-md text-on-surface-variant text-[12px]">
+<div class="flex items-center gap-space-sm">
+<button class="flex items-center gap-1 hover:text-primary transition-colors py-1">
+<span class="material-symbols-outlined text-[16px]">file_download</span>
+<span class="font-label-caps text-[10px]">EXPORT CSV</span>
+</button>
+<span class="text-surface-variant">•</span>
+<button class="flex items-center gap-1 hover:text-primary transition-colors py-1">
+<span class="material-symbols-outlined text-[16px]">share</span>
+<span class="font-label-caps text-[10px]">EXPORT CSV</span>
+</button>
+</div>
+<div class="flex items-center gap-1.5 text-primary-fixed">
+<span class="material-symbols-outlined text-[14px]">sensors</span>
+<span class="font-label-caps text-[10px] text-primary-fixed">RTK FIX 100%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Local Telemetry Scrubber Script -->
+<script>
+    (function initTelemetryInspector() {
+      const scrubber = document.getElementById('scrubberTrack');
+      const handle = document.getElementById('scrubberHandle');
+      const fill = document.getElementById('scrubberFill');
+      const puck = document.getElementById('inspectedPuck');
+      const tooltip = document.getElementById('scrubTooltip');
+      const tooltipSpeed = document.getElementById('tooltipSpeed');
+      const statSpeed = document.getElementById('statSpeed');
+      const statElevation = document.getElementById('statElevation');
+      const statGForce = document.getElementById('statGForce');
+      const pointCounter = document.getElementById('pointCounter');
+      const btnRecenter = document.getElementById('btnRecenter');
+      const btnLayerToggle = document.getElementById('btnLayerToggle');
+
+      if (!scrubber || !handle || !fill) return;
+
+      let isDragging = false;
+      const totalPoints = 2288;
+
+      // Waypoints along path: Segment 1 (124,286) to (102,432), Segment 2 (102,432) to (296,492)
+      function updateInspector(ratio) {
+        const clamped = Math.max(0, Math.min(1, ratio));
+        const pct = (clamped * 100).toFixed(1);
+        handle.style.left = pct + '%';
+        fill.style.width = pct + '%';
+
+        // Approximate point calculation along SVG path
+        let cx = 102;
+        let cy = 432;
+        if (clamped <= 0.45) {
+          const t = clamped / 0.45;
+          cx = 124 + (102 - 124) * t;
+          cy = 286 + (432 - 286) * t;
+        } else {
+          const t = (clamped - 0.45) / 0.55;
+          cx = 102 + (296 - 102) * t;
+          cy = 432 + (492 - 432) * t;
+        }
+
+        if (puck) {
+          puck.setAttribute('transform', `translate(${cx.toFixed(1)}, ${cy.toFixed(1)})`);
+        }
+
+        // Telemetry dynamic synthetic values
+        const speedVal = (38.2 + Math.sin(clamped * Math.PI) * 33.0).toFixed(1);
+        const elevVal = Math.round(694 + clamped * 28);
+        const gVal = (Math.sin(clamped * Math.PI * 3.5) * 0.85).toFixed(2);
+        const currentIdx = Math.round(clamped * (totalPoints - 1)) + 1;
+
+        if (tooltipSpeed) tooltipSpeed.textContent = speedVal;
+        if (statSpeed) statSpeed.textContent = speedVal;
+        if (statElevation) statElevation.textContent = elevVal;
+        if (statGForce) statGForce.textContent = (gVal >= 0 ? '+' : '') + gVal;
+        if (pointCounter) pointCounter.textContent = `INDEX ${currentIdx.toLocaleString()} / 2,288 PTS`;
+      }
+
+      function handleMove(e) {
+        const rect = scrubber.getBoundingClientRect();
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const ratio = (clientX - rect.left) / rect.width;
+        updateInspector(ratio);
+      }
+
+      scrubber.addEventListener('pointerdown', (e) => {
+        isDragging = true;
+        handleMove(e);
+        window.addEventListener('pointermove', handleMove);
+        window.addEventListener('pointerup', () => {
+          isDragging = false;
+          window.removeEventListener('pointermove', handleMove);
+        }, { once: true });
+      });
+
+      if (btnRecenter) {
+        btnRecenter.addEventListener('click', () => {
+          updateInspector(0.58);
+          btnRecenter.classList.add('text-primary-fixed');
+          setTimeout(() => btnRecenter.classList.remove('text-primary-fixed'), 400);
+        });
+      }
+
+      if (btnLayerToggle) {
+        let isSatellite = false;
+        btnLayerToggle.addEventListener('click', () => {
+          isSatellite = !isSatellite;
+          btnLayerToggle.classList.toggle('text-primary-fixed', isSatellite);
+        });
+      }
+    })();
+  </script>
+</div></main>
+
+</body></html>

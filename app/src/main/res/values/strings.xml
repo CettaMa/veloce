@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">GPS Speed Logger</string>
+
+    <!-- Top cockpit HUD status badges -->
+    <string name="hud_status_record">REC</string>
+    <string name="hud_status_auto_paused">AUTO-PAUSED</string>
+    <string name="hud_status_paused">PAUSED</string>
+    <string name="hud_status_standby">STANDBY</string>
+    <string name="hud_status_limit">LIMIT</string>
+
+    <!-- Fullscreen speed-only HUD -->
+    <string name="hud_fullscreen_desc">Fullscreen speed HUD</string>
+    <string name="hud_tap_to_exit">TAP TO EXIT</string>
+    <string name="hud_limit_prefix">LIMIT %1$s %2$s</string>
+
+    <!-- Telemetry deck -->
+    <string name="deck_sparkline_label">LIVE SPEED · 60s</string>
+    <string name="deck_sprint_0_100">0-100</string>
+    <string name="deck_duration">DURATION</string>
+    <string name="deck_distance">DISTANCE</string>
+    <string name="deck_max">MAX</string>
+    <string name="deck_avg_speed">AVG SPEED</string>
+    <string name="deck_elevation">ELEVATION</string>
+    <string name="deck_points">POINTS</string>
+    <string name="deck_latitude">LATITUDE</string>
+    <string name="deck_longitude">LONGITUDE</string>
+
+    <!-- Settings -->
+    <string name="settings_auto_pause_after">Auto-pause after</string>
+    <string name="settings_hud_mirror">HUD mirror (windshield)</string>
+    <string name="settings_hud_night_dim">Night dimming (HUD)</string>
+
+    <!-- Notification -->
+    <string name="notif_title_recording">GPS REC</string>
+    <string name="notif_title_paused">GPS Logging Paused</string>
+    <string name="notif_title_auto_paused">GPS Auto-Paused</string>
+    <string name="notif_action_pause">Pause</string>
+    <string name="notif_action_resume">Resume</string>
+    <string name="notif_action_stop">Stop</string>
+</resources>
